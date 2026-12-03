@@ -1,0 +1,16 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+.env
+.pytest_cache
+.ruff_cache
+.ka/
+eval/out/*.log
+lambda/build/
+aws-credentials
+secrets.tar.enc
+pre-commit-scripts/
+post-commit-scripts/
