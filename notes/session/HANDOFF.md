@@ -14,7 +14,7 @@ Bedrock Knowledge Agent: RAG Assistant | AWS Bedrock, S3, Lambda · 2026
 Numbers get measured (D-7) and the lines rewritten at the end.
 
 ## Where we are
-**2026-11-12 night:** v1 (Gemini + S3 Vectors + Lambda, D-15…D-19) built, deployed, evaluated 40/40, documented. AWS destroyed and verified empty; secrets repacked. Remaining: user pushes (token one-off) and flips the repo public.
+**2026-12-03:** v1 (Gemini + S3 Vectors + Lambda, D-15…D-19) built, deployed, evaluated 40/40, documented. AWS destroyed and verified empty; project published to the public repository `ItsMeMuskanBansal/Bedrock-knowledge-agent`. Local encrypted secrets remain unpublished.
 Bedrock v2 parked: `docs/V2-BEDROCK.md` + `infra-bedrock-v2/`.
 
 ## Audit facts (read-only probes, profile `shopease`, ap-southeast-2)
